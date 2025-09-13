@@ -1,0 +1,41 @@
+/* h1{
+    color: magenta;
+}
+.color{
+    color: greenyellow;
+}
+#color{
+    color: gold;
+} */
+body {
+  display: flex;
+  /* justify-content: center;
+  align-items: center; */
+  height: 100vh;
+  margin: 0;
+  background-color: #f0f0f0;
+}
+
+.flag {
+  display: flex;
+  width: 450px;        
+  height: 350px;        
+  border: 1px solid #333;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.stripe {
+  flex: 1;
+}
+
+.black {
+  background-color: #000000;
+}
+
+.yellow {
+  background-color: #FDDA24;
+}
+
+.red {
+  background-color: #EF3340;
+}
